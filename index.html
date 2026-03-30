@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Table Example</title>
+</head>
+<body>
+
+<h2>Student Marks Table</h2>
+
+<table border="2">
+    <tr>
+        <th rowspan="2">Student Name</th>
+        <th colspan="3">Marks</th>
+    </tr>
+
+    <tr>
+        <th>Maths</th>
+        <th>Science</th>
+        <th>English</th>
+    </tr>
+
+    <tr>
+        <td>Usha</td>
+        <td>85</td>
+        <td>90</td>
+        <td>77</td>
+    </tr>
+
+    <tr>
+        <td>Ammu</td>
+        <td>69</td>
+        <td>76</td>
+        <td>88</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Timetable</title>
+</head>
+<body>
+
+<h2 align="center">Class Timetable</h2>
+
+<table border="3" cellspacing="5" cellpadding="10" align="center">
+
+    <caption><b>Weekly Timetable - Grade 10</b></caption>
+
+    <tr>
+        <th>Day / Period</th>
+        <th>9:00 - 10:00</th>
+        <th>10:00 - 11:00</th>
+        <th>11:00 - 12:00</th>
+        <th>12:00 - 1:00</th>
+        <th>1:00 - 2:00</th>
+        <th>2:00 - 3:00</th>
+    </tr>
+
+    <tr>
+        <th>Monday</th>
+        <td>English</td>
+        <td>Math</td>
+        <td>Science</td>
+        <td rowspan="6"><b>Lunch Break</b></td>
+        <td>History</td>
+        <td>Computer</td>
+    </tr>
+
+    <tr>
+        <th>Tuesday</th>
+        <td>Math</td>
+        <td>English</td>
+        <td>Geography</td>
+        <td colspan="2" align="center">Computer Lab</td>
+    </tr>
+
+    <tr>
+        <th>Wednesday</th>
+        <td>Science</td>
+        <td>Math</td>
+        <td>English</td>
+        <td>Physical Ed.</td>
+        <td>History</td>
+    </tr>
+
+    <tr>
+        <th>Thursday</th>
+        <td colspan="2" align="center">Science Lab</td>
+        <td>Math</td>
+        <td>English</td>
+        <td>Geography</td>
+    </tr>
+
+    <tr>
+        <th>Friday</th>
+        <td>English</td>
+        <td>Science</td>
+        <td>Math</td>
+        <td colspan="2" align="center">Sports</td>
+    </tr>
+
+    <tr>
+        <th>Saturday</th>
+        <td>Math</td>
+        <td>English</td>
+        <td>Science</td>
+        <td>History</td>
+        <td colspan="2" align="center">Sports</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h2 align="center">Student Registration Form</h2>
+
+<form>
+<table border="1" align="center" cellpadding="8" cellspacing="0">
+
+<tr>
+    <td>Full Name:</td>
+    <td><input type="text" name="fullname" placeholder="Enter your name"></td>
+</tr>
+
+<tr>
+    <td>Register number:</td>
+    <td><input type="Register no" name="Register number" placeholder="Enter Register number"></td>
+</tr>
+
+<tr>
+    <td>Mobile Number:</td>
+    <td><input type="number" name="Mobile number" placeholder="Enter Mobile number"></td>
+</tr>
+
+<tr>
+    <td>Date of Birth:</td>
+    <td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+    <td>Gender:</td>
+    <td>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+    </td>
+</tr>
+
+<tr>
+    <td>Hobbies:</td>
+    <td>
+        <input type="checkbox" name="hobby" value="Reading"> Reading
+        <input type="checkbox" name="hobby" value="Dance"> Dance
+        <input type="checkbox" name="hobby" value="Music"> Music
+    </td>
+</tr>
+
+<tr>
+    <td>Course:</td>
+    <td>
+        <select name="course">
+            <option value="">--Select Course--</option>
+            <option value="CST">CST</option>
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="CSM">CSM</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td> Collage Address:</td>
+    <td>
+        <textarea name=" Collage address" rows="4" cols="30" placeholder="Enter your  Collage address"></textarea>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2" align="center">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>
+
+
+
+Main File: frames.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Frames Example</title>
+</head>
+<frameset cols="30%,40%,30%" noresize>
+<frame src="image.html">
+<frame src="text.html">
+<frame src="link.html">
+<noframes>
+<body>
+Your browser does not support frames.
+</body>
+</noframes>
+</frameset>
+</html>
+image.html
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Image Frame</h3>
+<img src="https://images.pexels.com/photos/994605/pexels-photo-994605.jpeg"
+
+alt="Sample Image" width="300" height="300">
+
+</body>
+</html>
+text.html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Text Frame</h3>
+<p>
+HTML frames divide the browser window into multiple sections,
+each capable of loading a separate document.
+</p>
+</body>
+</html>
+link.html
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Link Frame</h3>
+<a href=" https://sasi.ac.in/" target="_blank">
+Visit Sasi web site
+</a>
+</body>
+</html>
